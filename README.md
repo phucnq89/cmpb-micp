@@ -1,4 +1,4 @@
-# cmpb-micp: hybrid ROI zero-watermarking and RONI embedding for medical image protection
+# hybrid ROI zero-watermarking and RONI embedding for medical image protection
 
 Reference implementation and complete experimental protocol of the article
 
