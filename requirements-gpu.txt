@@ -1,0 +1,12 @@
+# Optional packages for the two steps that use a deep-learning framework (see README.md):
+#   experiments/e0_xray_roi.py       anatomical ROI for chest radiographs   (torch, torchxrayvision)
+#   experiments/e6b_regeneration.py  learned regeneration attacks           (torch, diffusers, compressai)
+# The core protocol (E0 ... E9) does not need them.
+torch>=2.1
+torchvision
+diffusers>=0.27
+transformers>=4.38
+accelerate
+safetensors
+compressai>=1.2
+torchxrayvision>=1.2

@@ -1,0 +1,21 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.43",
+  "machine": "x86_64",
+  "processor": "",
+  "cpu_count": 16,
+  "cpu_usable": 16,
+  "mem_usable_gb": 24.0,
+  "numpy": "2.2.6",
+  "opencv": "5.0.0",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "pyyaml": "6.0.3",
+  "smoke": false,
+  "time_utc": "2026-11-24 14:30:17",
+  "gpu": [
+    "NVIDIA RTX 5880 Ada Generation, 49140 MiB"
+  ],
+  "cpu_model": "Intel(R) Xeon(R) Silver 4416+",
+  "mem_total_gb": 24.0
+}

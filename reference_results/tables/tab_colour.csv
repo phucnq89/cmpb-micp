@@ -1,0 +1,4 @@
+Modality,PSNR (dB),PSNR R,PSNR G,PSNR B,Max $|\Delta C_b|$,Max $|\Delta C_r|$,Mean $\Delta E$ (RONI),Max $\Delta E$
+Colonoscopy,46.8015,46.8015,46.8015,46.8015,0.0,0.0,0.4236,5.2576
+Dermoscopy,44.8184,44.8184,44.8184,44.8184,0.0,0.0,0.6186,5.2747
+Ultrasound,45.6206,45.6206,45.6206,45.6206,0.0,0.0,0.4603,7.3311

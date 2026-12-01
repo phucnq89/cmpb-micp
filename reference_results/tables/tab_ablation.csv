@@ -1,0 +1,18 @@
+Variant,Removed / replaced module,PSNR (dB),NC,BER$_{\mathrm{Zero}}$,BER$_{\mathrm{RONI}}$,Own. (\%),Auth. (\%),Reloc. fail. (\%),Impostor NC max,Margin
+Complete framework,--,44.9074,0.996,0.0023,0.0952,98.9,83.53,0.22,0.9507,-0.0571
+Grid anchors (no SIFT selection),SIFT anchors,44.9024,0.9926,0.0044,0.1022,97.72999999999999,82.6,0.25,0.9511,-0.1047
+No anchor clearance,Anchor clearance,44.9051,0.997,0.0017,0.0956,99.29,83.57,0.16,0.9424,-0.0206
+No relocation,SIFT relocation,44.9074,0.836,0.1241,0.2541,65.98,51.29,34.78,0.8995,-0.6296
+No consensus validation,Consensus validation,44.9074,0.9955,0.0027,0.1003,98.72,82.11,1.03,0.8995,-0.0187
+"Re-detected anchors, no relocation",Stored anchors + relocation,44.9074,0.7428,0.1808,0.347,29.39,21.12,34.78,0.7629,-0.4256
+Cartesian patch (no log-polar),Log-polar,44.9044,0.9954,0.0027,0.0961,98.77,83.43,0.2,0.9455,-0.061
+"Cartesian patch, no relocation",Log-polar + relocation,44.9044,0.8362,0.1238,0.2545,65.83,51.28,34.78,0.8952,-0.6197
+Median binarization,Keyed projection,44.9074,0.9972,0.0016,0.0953,99.31,83.49,0.41000000000000003,0.9888,-0.0664
+Unweighted voting,Vote weighting,44.9074,0.9929,0.0042,0.0951,97.89,83.50999999999999,0.25,0.9217,-0.0884
+Pixel-wise majority fusion,Decision-level voting,44.9074,0.9082,0.0581,0.1003,68.33,67.12,1.03,0.721,-0.1763
+Pixel-wise majority + median bits (original submission),Voting + projection,44.9074,0.9427,0.0357,0.1003,82.26,75.29,1.03,0.8919,-0.3335
+Single anchor ($K = 1$),Multi-anchor fusion,44.9056,0.9232,0.0502,0.1027,76.9,73.87,1.0699999999999998,0.8036,-0.35
+No ECC (repetition only),ECC,44.9053,0.996,0.0023,0.0941,98.91,83.98,0.22999999999999998,0.9507,-0.0571
+Hard BCH decoding,Soft decoding,44.9074,0.996,0.0023,0.0991,98.9,82.88,0.22,0.9507,-0.0571
+QIM on block sum,Differential QIM,39.0753,0.996,0.0023,0.1021,98.9,81.53,0.21,0.9507,-0.0574
+Pixel-domain QIM,Block-domain QIM,43.8257,0.996,0.0023,0.1452,98.91,72.50999999999999,0.2,0.9507,-0.0568

@@ -1,0 +1,16 @@
+Manipulation,Subsequent processing,16 px,24 px,32 px,48 px,F1 (localization)
+Lesion removal,None,54.669999999999995,76.0,90.67,97.33000000000001,0.5089
+Lesion insertion,None,85.67,100.0,100.0,100.0,0.68455
+Copy-move,None,89.0,98.0,98.67,99.67,0.846475
+Local resize,None,8.0,20.330000000000002,43.0,70.33,0.15825
+Splice,None,78.0,93.0,98.0,99.67,0.7836000000000001
+Lesion removal,JPEG (QF 70),54.0,76.0,90.33,97.0,0.5064500000000001
+Lesion insertion,JPEG (QF 70),85.0,100.0,100.0,100.0,0.6793500000000001
+Copy-move,JPEG (QF 70),88.33,98.0,98.67,99.67,0.845175
+Local resize,JPEG (QF 70),7.33,19.67,42.33,70.33,0.155325
+Splice,JPEG (QF 70),78.33,93.33,97.67,99.67,0.785225
+Lesion removal,Rotation by $5^{\circ}$,54.669999999999995,75.67,90.0,97.0,0.506275
+Lesion insertion,Rotation by $5^{\circ}$,85.0,100.0,100.0,100.0,0.6824250000000001
+Copy-move,Rotation by $5^{\circ}$,88.67,98.0,98.67,99.33,0.84365
+Local resize,Rotation by $5^{\circ}$,7.33,20.330000000000002,42.33,70.67,0.15615
+Splice,Rotation by $5^{\circ}$,77.33,92.67,97.33000000000001,99.67,0.779625

@@ -1,0 +1,9 @@
+# Python 3.10 - 3.13.  The exact versions of the reference environment are in constraints.txt:
+#     pip install -r requirements.txt -c constraints.txt
+numpy>=1.24
+opencv-python-headless>=4.8     # no display libraries needed on a server; SIFT is included
+pandas>=2.0
+matplotlib>=3.7
+PyYAML>=6.0
+# No deep-learning framework is needed: the VGG19 baseline runs in NumPy and only reads the
+# weight file weights/vgg19_imagenet.pth (torchvision state dict), see README.md.

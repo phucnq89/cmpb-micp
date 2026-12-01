@@ -1,0 +1,9 @@
+Regeneration model,PSNR (dB),SSIM,NC,BER$_{\mathrm{Zero}}$,BER$_{\mathrm{RONI}}$,Own. (\%),Auth. (\%),Alarm (\%)
+"Latent-diffusion autoencoder (KL-f8, SD)",33.177,0.8761,1.0,0.0,0.0367,100.0,97.33000000000001,0.67
+"Latent-diffusion autoencoder (KL-f8, SDXL)",33.9788,0.8856,1.0,0.0,0.0286,100.0,98.33,0.33
+"Learned codec, factorized prior, quality 1",32.1708,0.8393,0.9995,0.0002,0.4968,100.0,0.0,0.0
+"Learned codec, factorized prior, quality 3",34.9527,0.876,1.0,0.0,0.4679,100.0,0.0,0.0
+"Learned codec, factorized prior, quality 6",39.7325,0.9434,1.0,0.0,0.0259,100.0,99.67,0.0
+"Learned codec, Cheng2020 anchor, quality 1",33.1359,0.8488,0.9991,0.0005,0.4941,100.0,0.0,0.0
+"Learned codec, Cheng2020 anchor, quality 3",35.5676,0.8894,0.9999,0.0,0.4738,100.0,0.0,0.0
+"Learned codec, Cheng2020 anchor, quality 6",40.3507,0.9489,1.0,0.0,0.0153,100.0,100.0,0.0

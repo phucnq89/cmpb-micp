@@ -1,0 +1,8 @@
+Modality,Accepted,Enlarged,Redrawn,Excluded,Pending
+CT,48,1,1,0,0
+Colonoscopy,50,0,0,0,0
+MRI,47,0,3,0,0
+Dermoscopy,37,10,3,2,0
+Ultrasound,49,0,1,0,0
+Chest radiography,0,50,0,0,0
+All,231,61,8,2,0

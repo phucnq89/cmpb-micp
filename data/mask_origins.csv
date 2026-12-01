@@ -1,0 +1,304 @@
+name,method,detail,reviewer,decision,date
+Skin_42,annotation:dataset,margin=8,,,2026-11-22
+CT_1,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_2,expert:redrawn(rule:body),,BS1,redrawn,2026-11-23
+CT_3,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_4,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_5,expert:enlarged(rule:body),enlarged by 15 px,BS1,enlarged,2026-11-23
+CT_6,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_7,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_8,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_9,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_10,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_11,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_12,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_13,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_14,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_15,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_16,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_17,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_18,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_19,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_20,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_21,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_22,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_23,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_24,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_25,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_26,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_27,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_28,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_29,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_30,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_31,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_32,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_33,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_34,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_35,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_36,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_37,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_38,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_39,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_40,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_41,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_42,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_43,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_44,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_45,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_46,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_47,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_48,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_49,rule:body,margin=0,BS1,accepted,2026-11-23
+CT_50,rule:body,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_1,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_2,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_3,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_4,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_5,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_6,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_7,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_8,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_9,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_10,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_11,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_12,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_13,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_14,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_15,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_16,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_17,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_18,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_19,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_20,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_21,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_22,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_23,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_24,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_25,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_26,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_27,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_28,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_29,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_30,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_31,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_32,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_33,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_34,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_35,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_36,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_37,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_38,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_39,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_40,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_41,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_42,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_43,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_44,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_45,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_46,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_47,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_48,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_49,rule:field,margin=0,BS1,accepted,2026-11-23
+Colonoscopy_50,rule:field,margin=0,BS1,accepted,2026-11-23
+MRI_1,expert:redrawn(rule:foreground),,BS1,redrawn,2026-11-23
+MRI_2,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_3,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_4,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_5,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_6,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_7,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_8,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_9,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_10,expert:redrawn(rule:foreground),,BS1,redrawn,2026-11-23
+MRI_11,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_12,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_13,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_14,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_15,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_16,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_17,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_18,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_19,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_20,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_21,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_22,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_23,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_24,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_25,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_26,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_27,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_28,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_29,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_30,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_31,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_32,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_33,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_34,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_35,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_36,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_37,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_38,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_39,expert:redrawn(rule:foreground),,BS1,redrawn,2026-11-23
+MRI_40,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_41,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_42,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_43,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_44,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_45,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_46,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_47,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_48,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_49,rule:foreground,margin=0,BS1,accepted,2026-11-23
+MRI_50,rule:foreground,margin=0,BS1,accepted,2026-11-23
+Skin_1,expert:enlarged(rule:lesion),enlarged by 20 px,BS1,enlarged,2026-11-23
+Skin_2,rule:lesion,,BS1,excluded,2026-11-23
+Skin_3,expert:redrawn(annotation:dataset),,BS1,redrawn,2026-11-23
+Skin_4,rule:lesion,,BS1,excluded,2026-11-23
+Skin_5,expert:enlarged(rule:lesion),enlarged by 15 px,BS1,enlarged,2026-11-23
+Skin_6,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_7,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_8,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_9,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_10,expert:enlarged(annotation:dataset),enlarged by 10 px,BS1,enlarged,2026-11-23
+Skin_11,expert:enlarged(annotation:dataset),enlarged by 10 px,BS1,enlarged,2026-11-23
+Skin_12,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_13,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_14,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_15,expert:redrawn(annotation:dataset),,BS1,redrawn,2026-11-23
+Skin_16,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_17,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_18,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_19,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_20,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_21,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_22,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_23,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_24,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_25,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_26,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_27,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_28,expert:enlarged(annotation:dataset),enlarged by 20 px,BS1,enlarged,2026-11-23
+Skin_29,expert:enlarged(annotation:dataset),enlarged by 15 px,BS1,enlarged,2026-11-23
+Skin_30,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_31,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_32,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_33,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_34,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_35,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_36,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_37,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_38,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_39,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_40,expert:enlarged(annotation:dataset),enlarged by 30 px,BS1,enlarged,2026-11-23
+Skin_41,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_43,expert:enlarged(annotation:dataset),enlarged by 10 px,BS1,enlarged,2026-11-23
+Skin_44,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_45,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_46,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_47,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_48,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_49,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_50,annotation:dataset,margin=8,BS1,accepted,2026-11-23
+Skin_51,expert:enlarged(annotation:dataset),enlarged by 15 px,BS1,enlarged,2026-11-23
+Ultrasound_1,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_2,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_3,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_4,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_5,expert:redrawn(rule:sector),,BS1,redrawn,2026-11-23
+Ultrasound_6,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_7,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_8,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_9,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_10,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_11,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_12,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_13,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_14,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_15,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_16,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_17,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_18,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_19,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_20,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_21,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_22,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_23,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_24,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_25,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_26,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_27,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_28,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_29,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_30,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_31,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_32,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_33,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_34,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_35,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_36,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_37,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_38,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_39,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_40,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_41,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_42,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_43,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_44,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_45,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_46,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_47,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_48,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_49,rule:sector,margin=24,BS1,accepted,2026-11-23
+Ultrasound_50,rule:sector,margin=24,BS1,accepted,2026-11-23
+Xray_1,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_2,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_3,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_4,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_5,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_6,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_7,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_8,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_9,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_10,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_11,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_12,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_13,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_14,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_15,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_16,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_17,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_18,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_19,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_20,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_21,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_22,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_23,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_24,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_25,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_26,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_27,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_28,expert:enlarged(model:chestx_det),enlarged by 40 px,BS1,enlarged,2026-11-23
+Xray_29,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_30,expert:enlarged(model:chestx_det),enlarged by 30 px,BS1,enlarged,2026-11-23
+Xray_31,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_32,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_33,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_34,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_35,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_36,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_37,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_38,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_39,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_40,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_41,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_42,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_43,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_44,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_45,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_46,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_47,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_48,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_49,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Xray_50,expert:enlarged(model:chestx_det),enlarged by 15 px,BS1,enlarged,2026-11-23
+Skin_52,expert:redrawn(annotation:dataset),,BS1,redrawn,2026-11-23
+Skin_53,expert:enlarged(annotation:dataset),enlarged by 15 px,BS1,enlarged,2026-11-23

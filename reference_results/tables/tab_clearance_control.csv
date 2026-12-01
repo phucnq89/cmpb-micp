@@ -1,0 +1,23 @@
+Quantity,Trials,Without the rule,With the rule
+Eligible images,300,300,300
+Changed ROI pixels,300,0,0
+"PSNR (dB), mean",300,44.91,44.91
+"Genuine, attacked: $S_w$ mean",20700,0.9970,0.9960
+"Genuine, attacked: $S_w$ first percentile",20700,0.9218,0.8936
+"Genuine, attacked: ownership acceptance (\%), $\tau_w$ = 0.78",20700,99.90,99.78
+"Genuine, attacked: ownership acceptance (\%), $\tau_w$ = 0.90",20700,99.28,98.90
+"Genuine, attacked: ownership acceptance (\%), $\tau_w$ = 0.95",20700,98.34,97.80
+"Genuine, attacked: dual-path acceptance (\%)",20700,83.57,83.53
+"Non-genuine, ownership level: accepted, $\tau_w$ = 0.78",33900,1521 (4.487),490 (1.445)
+"Non-genuine, ownership level: accepted, $\tau_w$ = 0.90",33900,306 (0.903),50 (0.147)
+"Non-genuine, ownership level: accepted, $\tau_w$ = 0.95",33900,40 (0.118),7 (0.021)
+"Impostor of the same modality, CT: accepted, $\tau_w$ = 0.90",2450,0 (0.00),0 (0.00)
+"Impostor of the same modality, Colonoscopy: accepted, $\tau_w$ = 0.90",2450,26 (1.06),0 (0.00)
+"Impostor of the same modality, MRI: accepted, $\tau_w$ = 0.90",2450,0 (0.00),0 (0.00)
+"Impostor of the same modality, Dermoscopy: accepted, $\tau_w$ = 0.90",2450,0 (0.00),0 (0.00)
+"Impostor of the same modality, Ultrasound: accepted, $\tau_w$ = 0.90",2450,233 (9.51),0 (0.00)
+"Impostor of the same modality, Chest radiography: accepted, $\tau_w$ = 0.90",2450,44 (1.80),49 (2.00)
+"Impostor of another modality: accepted, $\tau_w$ = 0.90",15300,0,0
+"Non-genuine, dual-path level: accepted",36300,0,0
+Non-genuine: largest $S_{\mathrm{final}}$,36300,0.8938,0.8397
+ROI substituted: largest $S_{\mathrm{final}}$,900,0.8938,0.7509

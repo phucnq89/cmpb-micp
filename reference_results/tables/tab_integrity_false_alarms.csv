@@ -1,0 +1,19 @@
+Group,Benign processing,False alarms (\%),Trials
+None,No attack,0.0,300
+Conventional,Gaussian noise,0.0,1800
+Conventional,Salt & pepper noise,0.38999999999999996,1800
+Conventional,Speckle noise,0.0,1800
+Conventional,JPEG compression,0.0,900
+Conventional,Median filtering,12.33,600
+Conventional,Average filtering,0.83,600
+Conventional,Gaussian filtering,0.0,600
+Geometric,Rotation,0.0,3000
+Geometric,Scaling,0.0,1200
+Geometric,Translation,0.0,1200
+Geometric,Cropping,0.0,1200
+Compound,Gaussian noise + Median filtering,0.0,600
+Compound,JPEG compression + Median filtering,10.83,600
+Compound,Scaling + Cropping,4.83,600
+Compound,Rotation + Scaling,6.17,600
+Compound,JPEG compression + Rotation,0.0,300
+Compound,Gaussian noise + Cropping,0.0,300

@@ -1,0 +1,21 @@
+Set of trials,Trials,$\tau_w$ = 0.78,$\tau_w$ = 0.85,$\tau_w$ = 0.90,$\tau_w$ = 0.95
+"Genuine, clean and attacked",21000,99.79,99.42,98.91,97.83
+"Genuine, attacked",20700,99.78,99.41,98.90,97.80
+"Genuine, attacked: CT",3450,100.00,100.00,100.00,100.00
+"Genuine, attacked: Colonoscopy",3450,99.94,99.94,99.91,99.39
+"Genuine, attacked: MRI",3450,99.88,99.59,99.33,98.84
+"Genuine, attacked: Dermoscopy",3450,98.87,96.96,94.41,90.99
+"Genuine, attacked: Ultrasound",3450,100.00,100.00,99.97,99.71
+"Genuine, attacked: Chest radiography",3450,100.00,99.97,99.77,97.88
+"Non-genuine, four classes",34800,517 (1.49),219 (0.63),55 (0.16),8 (0.02)
+Non-genuine: Other protected image,30000,486 (1.62),203 (0.68),49 (0.16),7 (0.02)
+Non-genuine: Wrong keys,1500,0 (0.00),0 (0.00),0 (0.00),0 (0.00)
+Non-genuine: Wrong scrambling key,1500,0 (0.00),0 (0.00),0 (0.00),0 (0.00)
+Non-genuine: ROI substituted,1800,31 (1.72),16 (0.89),6 (0.33),1 (0.06)
+"Impostor, same modality: CT",2450,0 (0.00),0 (0.00),0 (0.00),0 (0.00)
+"Impostor, same modality: Colonoscopy",2450,3 (0.12),0 (0.00),0 (0.00),0 (0.00)
+"Impostor, same modality: MRI",2450,0 (0.00),0 (0.00),0 (0.00),0 (0.00)
+"Impostor, same modality: Dermoscopy",2450,6 (0.24),1 (0.04),0 (0.00),0 (0.00)
+"Impostor, same modality: Ultrasound",2450,0 (0.00),0 (0.00),0 (0.00),0 (0.00)
+"Impostor, same modality: Chest radiography",2450,476 (19.43),202 (8.24),49 (2.00),7 (0.29)
+"Impostor, another modality",15300,1 (0.01),0 (0.00),0 (0.00),0 (0.00)

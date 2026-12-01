@@ -1,0 +1,39 @@
+{
+  "title": "cmpb-micp: hybrid ROI zero-watermarking and RONI embedding for medical image protection",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "description": "<p>Reference implementation and complete experimental protocol of a hybrid framework for medical image protection. A zero-watermark is derived from robust features of the region of interest (ROI), which is left unchanged, and a keyed digest of these features is embedded in the region of non-interest (RONI). The repository contains the library, the scripts of all experiments (fidelity, robustness under 69 attack settings, decision analysis, ablation, parameter sensitivity, security, ROI integrity, baselines, scale and run time), the provenance manifest of the 300 public images used, and the result tables of the article as CSV files. The images themselves are third-party material and are not redistributed.</p><p>Article: Phuc Nguyen, Tan Hanh, Truong Duy Dinh and Trong Thua Huynh, &quot;An Innovative Hybrid Framework for Robust Medical Image Protection Based on ROI Zero-Watermarking and RONI Embedding&quot;, submitted to Computer Methods and Programs in Biomedicine, 2026.</p>",
+  "creators": [
+    {
+      "name": "Nguyen, Phuc",
+      "affiliation": "Faculty of Information Systems, University of Economics and Law, Ho Chi Minh City, Vietnam; Vietnam National University, Ho Chi Minh City, Vietnam; Posts and Telecommunications Institute of Technology, Vietnam",
+      "orcid": "0000-0002-6577-0159"
+    },
+    {
+      "name": "Tan, Hanh",
+      "affiliation": "Posts and Telecommunications Institute of Technology, Vietnam"
+    },
+    {
+      "name": "Dinh, Truong Duy",
+      "affiliation": "Posts and Telecommunications Institute of Technology, Vietnam",
+      "orcid": "0000-0002-9993-9792"
+    },
+    {
+      "name": "Huynh, Trong Thua",
+      "affiliation": "Posts and Telecommunications Institute of Technology, Vietnam",
+      "orcid": "0000-0003-3934-1067"
+    }
+  ],
+  "keywords": [
+    "medical image protection",
+    "ROI zero-watermarking",
+    "RONI embedding",
+    "robust feature extraction",
+    "robust authentication",
+    "diagnostic integrity"
+  ]
+}

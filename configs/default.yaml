@@ -1,0 +1,75 @@
+# cmpb-v1 default configuration.  Every experiment logs the full configuration it used.
+seed: 2026
+image_size: 512            # host images are resized to image_size x image_size
+wm_size: 32                # binary watermark: wm_size x wm_size  (n = wm_size^2 signature bits per anchor)
+secret:
+  kw: "CMPB-owner-key-W"   # pass-phrase of the watermark scrambling key k_w
+  kf: "CMPB-owner-key-F"   # pass-phrase of the payload scrambling / interleaving key k_f
+  per_image: true          # diversify k_w and k_f with the image identifier
+roi:
+  guard: 4                 # guard band (px) between the ROI and the embedding slots
+  central_fraction: 0.7
+  margin: {Ultrasound: 24} # safety enlargement (px) of the rule-based masks; a number, or one value per modality
+  annotation: {Skin: 8}    # modalities whose ROI is the annotation of the source dataset, enlarged by this many px
+  presets: {CT: body, MRI: foreground, Ultrasound: sector, Colonoscopy: field, Xray: central, Skin: lesion}
+sift:
+  contrast_threshold: 0.015
+  edge_threshold: 10
+  sigma: 1.6
+anchor:
+  mode: sift               # sift | grid (ablation: anchors without SIFT)
+  K: 9                     # number of anchors (odd)
+  rank: response           # response | entropy
+  min_sigma: 2.0
+  radius_factor: 6.0       # R = radius_factor * sigma, clipped to [radius_min, radius_max]
+  radius_min: 16
+  radius_max: 48
+  min_dist_factor: 1.0     # minimum centre distance between anchors (in units of R)
+  clearance: 24            # extra distance (px) between the sampling disc of an anchor and the ROI boundary (0: none)
+  redetect: false          # true: re-detect the anchors on the suspicious image (ablation)
+feature:
+  transform: logpolar      # logpolar | cartesian (ablation)
+  normalize_orientation: true
+  n_theta: 128
+  n_rad: 128
+  rmin_ratio: 0.08         # inner radius of the log-polar grid (fraction of R)
+  ll_size: 32              # two-level Haar approximation of the 128 x 128 log-polar patch
+  presmooth_sigma: 2.5     # Gaussian pre-smoothing (px) applied before sampling
+  binarize: projection     # projection (keyed projections of the equalised spectrum) | median (VER-1 rule)
+  n_low: 16                # low-frequency DCT block n_low x n_low used by the signature
+  gamma: 1.0               # spectral equalisation exponent
+  fusion: vote_soft        # vote_soft | vote (decision-level voting) | pixel_majority (VER-1 rule)
+digest:
+  n_low: 8                 # low-frequency DCT block used by the digest
+  gamma: 0.5
+  max_bits: 256            # payload budget; every anchor contributes 7*floor(max_bits/(7K)) bits
+embed:
+  block: 4                 # b: slot = two adjacent b x b luminance blocks (coef = haar) or one block (coef = dc)
+  coef: haar               # haar: difference of the two block sums | dc: block sum
+  delta: 40                # QIM step Delta on the slot coefficient
+  ecc: bch15_7             # bch15_7 | none
+  decoding: soft           # soft (maximum-likelihood) | hard (bounded-distance) BCH decoding
+register:
+  enabled: true
+  n_template: 400          # template keypoints stored in the record
+  ratio: 0.8               # Lowe ratio test
+  ransac_thr: 2.0          # RANSAC reprojection threshold (px)
+  min_inliers: 8           # confident estimate
+  min_inliers_weak: 4      # weak estimate, kept as a hypothesis and validated by the vote consensus
+  consensus: true          # choose the alignment hypothesis with the highest inter-anchor consensus
+  consensus_min: 0.25      # below this consensus the relocation is reported as not confirmed
+decision:                  # two nested levels: ownership S_w >= tau_w; dual-path S_w >= tau_w and S_final >= tau
+  alpha: 0.6               # weight of the watermark path in S_final (preset value, verified by E3: table_alpha.csv)
+  tau: 0.90                # dual-path threshold on S_final (preset value, verified by E3: decision_summary.json, table_alpha.csv)
+  tau_w: 0.90              # ownership threshold on S_w (chosen by the authors on 24/11/2026 from the operating points of
+                           # the ownership level, E3: table_ownership_operating_points.csv)
+integrity:
+  enabled: true
+  tile: 8                  # t: tile size (px) of the ROI integrity code
+  k_sigma: 10.0            # outlier threshold in units of the estimated residual scale (calibrated by E7: integrity_summary.json)
+  t_abs: 6.0               # minimum absolute residual (grey levels) (calibrated by E7: integrity_summary.json)
+  sigma_floor: 1.0
+  min_cluster: 2           # tiles in the largest cluster that raise the alarm
+dataset:
+  same_content: []     # image pairs that show the same content (excluded from impostor trials); [] when none
+  max_impostors: 100                   # impostor images presented to every record in E3 (0 = all other images)

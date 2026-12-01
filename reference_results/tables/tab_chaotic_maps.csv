@@ -1,0 +1,6 @@
+Map,"Chaotic share, $\mu \in (0, 4]$ (\%)","Chaotic share, $\mu \in [3.6, 4]$ (\%)",Lyapunov exponent,Key-stream balance,Serial correlation,"Bit change, $\delta x_0 = 10^{-15}$",ms per $10^5$ iterations
+Logistic,9.75,89.5,0.65122,0.4983,0.00764,0.4942,111.70316
+Tent,50.0,100.0,0.69157,0.5027,0.00792,0.4941,472.83594
+Sine,12.0,88.5,0.65371,0.5022,-0.00207,0.0,133.16417
+Logistic--sine,100.0,100.0,0.69319,0.4914,0.00285,0.5036,277.92675
+Logistic--tent,100.0,100.0,0.693,0.50255,0.00172,0.50165,481.19287

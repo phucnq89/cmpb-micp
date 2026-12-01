@@ -1,0 +1,8 @@
+Regeneration surrogate,PSNR (dB),NC,BER$_{\mathrm{Zero}}$,BER$_{\mathrm{RONI}}$,Own. (\%),Auth. (\%),Alarm (\%)
+Non-local means denoising (h = 10),35.889,1.0,0.0,0.3356,100.0,21.0,0.0
+Non-local means denoising (h = 20),32.7902,0.9989,0.0006,0.3984,100.0,18.33,0.0
+Bilateral filtering (d = 9),35.2319,1.0,0.0,0.0356,100.0,98.33,0.0
+Down/up-sampling ($0.75\times$),41.1493,1.0,0.0,0.0019,100.0,100.0,0.0
+Down/up-sampling ($0.5\times$) + sharpening,36.8393,1.0,0.0,0.0083,100.0,100.0,0.0
+NLM + $0.75\times$ resampling + JPEG (QF 70),34.0176,1.0,0.0,0.3829,100.0,18.0,0.0
+Gaussian blur + sharpening + JPEG (QF 60),36.1704,1.0,0.0,0.0079,100.0,100.0,0.0

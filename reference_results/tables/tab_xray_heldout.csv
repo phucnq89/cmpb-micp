@@ -1,0 +1,2 @@
+Modality,ROI origin,Films,With annotation,Coverage (\%),"Coverage, min (\%)",Fully covered,Coverage of 99.9\% or more,Eligible,ROI share,ROI share (min),ROI share (max)
+Chest radiography,Segmentation model,89,89,99.99,99.81,69,87,89,0.3993,0.1605,0.6145

@@ -1,0 +1,4 @@
+No.,Criterion fixed before the trial,Without the rule,With the rule,Measured,Required,Met
+1,All images remain eligible and no ROI pixel is changed,300 of 300 eligible; 0 ROI pixels changed,300 of 300 eligible; 0 ROI pixels changed,300 of 300; 0,all eligible; 0 pixels,True
+2,False acceptance at the ownership level (threshold 0.90) falls at least 10-fold,0.903%,0.147%,6.1-fold,at least 10-fold,False
+3,"Genuine acceptance at the ownership level (threshold 0.78) and at the dual-path level is not lower by more than 0.01, and the dual-path level accepts no non-genuine trial",0.9990; 0.8357; 0 accepted,0.9978; 0.8353; 0 accepted,loss 0.0012; 0.0005; 0 accepted,loss at most 0.01; 0 accepted,True

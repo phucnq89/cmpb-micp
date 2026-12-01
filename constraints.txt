@@ -1,0 +1,14 @@
+# Reference environment of cmpb-micp: the exact versions of the core libraries under which the unit tests
+# and the quick end-to-end check were run (Python 3.10 and Python 3.12 on Linux x86_64, 21 Nov 2026).
+# All numbers of the manuscript must come from one environment: with other versions of the same
+# libraries a few robustness figures change in the third or fourth decimal.
+#
+#     pip install -r requirements.txt -c constraints.txt
+#     pip install -r requirements-gpu.txt -c constraints.txt       (optional GPU steps)
+#
+# These versions have binary wheels for Python 3.10 to 3.13.  NumPy 2.2.6 has none for Python 3.14.
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+pandas==2.3.3
+matplotlib==3.10.9
+PyYAML==6.0.3

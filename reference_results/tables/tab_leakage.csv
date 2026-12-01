@@ -1,0 +1,9 @@
+Statistic,Mean,Min,Max
+Fraction of ones in the shares of an image,0.5007,0.477,0.5271
+Largest deviation of a share's fraction of ones from 0.5,0.028,0.0088,0.0566
+Absolute correlation of a share and the watermark,0.0257,0.0108,0.0717
+Absolute correlation of a share and the scrambled watermark,0.0239,0.0104,0.0406
+Hamming distance between the shares of one image,0.4428,0.281,0.511
+Fraction of ones in the watermark,0.2826,0.2383,0.3623
+Fraction of ones in the scrambled watermark,0.4996,0.4482,0.54
+Hamming distance between the first shares of different images,0.5,0.3633,0.6211

@@ -1,0 +1,32 @@
+# Third-party images and the masks derived from them are not redistributed (README, section 4).
+/data/host/
+/data/masks/
+/data/masks_ref/
+/data/excluded/
+/data/replaced/
+
+# Results are produced by the scripts. reference_results/ is tracked.
+/results/
+/results_*/
+/server_check.txt
+
+# Model weights and scratch folders
+/weights/
+/_to_delete/
+
+# Archives
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS and editors
+.DS_Store
+._*
+.vscode/
