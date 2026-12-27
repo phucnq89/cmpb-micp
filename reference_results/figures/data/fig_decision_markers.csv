@@ -1,0 +1,8 @@
+kind,point,score,threshold,fpr,tpr,n_neg_accepted,n_pos_accepted,tpr_minus_chord
+marker,end of the vertical segment,S_final,0.853968,0.000000,0.846905,0,17785,
+marker,first operating point,S_w,1.000000,0.086614,0.868857,3300,18246,
+marker,first operating point,S_f,1.000000,0.039370,0.280000,1500,5880,
+reference,operating point at the threshold 0.74,S_final,0.740048,0.088924,0.989095,3388,20771,
+reference,lowest score of the non-genuine trials with S_w at its maximum,S_final,0.760317,0.087533,0.982810,3335,20639,
+reference,operating point nearest the threshold 0.55,S_f,0.550000,0.104961,0.867000,3999,18207,0.000000
+reference,largest height above the chord from the previous point to the top right corner,S_f,0.515873,0.362913,0.913429,13827,19182,0.008098

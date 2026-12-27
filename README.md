@@ -10,8 +10,8 @@ Every number, table and figure of the experimental section is produced by the sc
 this repository. No result is typed in or synthesised: each value is measured by running the
 pipeline (protect, attack, verify) and is written to `results/`.
 
-Version 1.0.0. The archived copy of this release is deposited on Zenodo; its DOI is given in the
-article and on the release page of the repository.
+Version 1.0.1 (section 11 lists the changes since version 1.0.0). The archived copy of each release is
+deposited on Zenodo; its DOI is given in the article and on the release page of the repository.
 
 ## 1. What is implemented
 
@@ -82,7 +82,7 @@ cmpb/                 library
 experiments/          one script per experiment (E0 .. E9) and make_figures.py
 configs/default.yaml  all parameters
 data/                 manifest of the image set, origin of the ROI masks, watermarks (section 4)
-reference_results/    the result tables of the article as CSV files (section 7)
+reference_results/    the result tables of the article and the data of its ROC panel as CSV files (section 7)
 tests/                unit tests on synthetic data and of the table writer
 tools/                dataset preparation, checks of the image set and of the result tables
 run_all.py            runs the whole protocol in order
@@ -261,6 +261,13 @@ attacks. E5 and E9 use a representative subset of 27 settings (`attacks.CORE`).
 of a new run (`results/tables/*.csv`) to be compared with the reported one. Figures are not included,
 because several of them show images of the source collections.
 
+`reference_results/figures/data/` holds the two data files of the ROC panel of `fig_decision`, which
+`experiments/make_figures.py` writes to `results/figures/data/`. `fig_decision_markers.csv` lists the three
+markers of the inset of the panel and four further operating points, with the numbers of accepted genuine
+and non-genuine trials. `fig_decision_groups.csv` lists the groups of trials between these operating points,
+with their size and their mean scores per class. These groups explain why the ROC curves consist of a few
+nearly straight segments.
+
 ## 8. Reproducibility
 
 * Deterministic: the noise of every (image, attack) pair is drawn from a generator seeded by
@@ -290,3 +297,13 @@ this repository. It does not cover the images of the source collections, which k
 of their sources.
 
 If you use this software, please cite the article above and the archived release (`CITATION.cff`).
+
+## 11. Version history
+
+* 1.0.1. `experiments/make_figures.py`: the ROC panel of `fig_decision` has an inset for false acceptance
+  rates up to 0.125, with markers at the first operating point of each single path and at the end of the
+  vertical segment of the fused curve. The function writes two data files, `fig_decision_markers.csv` and
+  `fig_decision_groups.csv` (section 7). The label of one ablation variant is shortened to
+  `Pixel-wise majority + median bits` in `tab_ablation` and `fig_ablation`. No experiment, parameter or
+  reported number changed.
+* 1.0.0. First release.

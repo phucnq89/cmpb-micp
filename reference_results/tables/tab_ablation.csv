@@ -10,7 +10,7 @@ Cartesian patch (no log-polar),Log-polar,44.9044,0.9954,0.0027,0.0961,98.77,83.4
 Median binarization,Keyed projection,44.9074,0.9972,0.0016,0.0953,99.31,83.49,0.41000000000000003,0.9888,-0.0664
 Unweighted voting,Vote weighting,44.9074,0.9929,0.0042,0.0951,97.89,83.50999999999999,0.25,0.9217,-0.0884
 Pixel-wise majority fusion,Decision-level voting,44.9074,0.9082,0.0581,0.1003,68.33,67.12,1.03,0.721,-0.1763
-Pixel-wise majority + median bits (original submission),Voting + projection,44.9074,0.9427,0.0357,0.1003,82.26,75.29,1.03,0.8919,-0.3335
+Pixel-wise majority + median bits,Voting + projection,44.9074,0.9427,0.0357,0.1003,82.26,75.29,1.03,0.8919,-0.3335
 Single anchor ($K = 1$),Multi-anchor fusion,44.9056,0.9232,0.0502,0.1027,76.9,73.87,1.0699999999999998,0.8036,-0.35
 No ECC (repetition only),ECC,44.9053,0.996,0.0023,0.0941,98.91,83.98,0.22999999999999998,0.9507,-0.0571
 Hard BCH decoding,Soft decoding,44.9074,0.996,0.0023,0.0991,98.9,82.88,0.22,0.9507,-0.0571

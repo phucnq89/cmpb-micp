@@ -426,6 +426,67 @@ def fig_acceptance(cfg):
     save(fig, "fig_acceptance", g.round(4), "acceptance at both decision levels per attack type")
 
 
+def _decision_points(pos, neg, a, roc, corner=0.74, tail=0.55):
+    """Operating points and groups of trials behind the shape of the ROC curves of fig_decision, panel (b).
+
+    roc: {score: (thr, tpr, fpr)} as returned by metrics.roc_curve (thresholds in decreasing order, +inf first), for the
+    scores S_final, S_w and S_f.  Returns two tables, written as data files of the figure.
+
+    points: the three markers of the inset (the last operating point of S_final without a false acceptance, and the first
+    operating point, at the largest finite threshold, of S_w and of S_f) and four reference points: the operating point of
+    S_final at the round threshold `corner`, at which its second segment has ended;  the operating point of S_final at the
+    lowest fused score of the non-genuine trials with S_w at its maximum;  the operating point of S_f nearest the round
+    threshold `tail`, where its last segment begins;  and the point of that last segment which lies highest above the chord
+    from its beginning to the corner (1, 1) (column tpr_minus_chord).
+
+    groups: the trials with lower <= score <= upper, for S_w and S_f at their maximum, for the two ranges of S_final that
+    end at the largest non-genuine score, and for S_f below the operating point nearest `tail`.  Per group: the number of
+    genuine trials, of non-genuine trials and of each non-genuine class, with the mean and the standard deviation (n - 1)
+    of S_w and of S_f."""
+    score = {"S_final": (a * pos.s_w + (1 - a) * pos.s_f, a * neg.s_w + (1 - a) * neg.s_f), "S_w": (pos.s_w, neg.s_w),
+             "S_f": (pos.s_f, neg.s_f)}
+
+    def at(kind, what, name, i, chord=np.nan):
+        thr, tpr, fpr = roc[name]
+        sp, sn = score[name]
+        return {"kind": kind, "point": what, "score": name, "threshold": thr[i], "fpr": fpr[i], "tpr": tpr[i],
+                "n_neg_accepted": int((sn >= thr[i]).sum()), "n_pos_accepted": int((sp >= thr[i]).sum()), "tpr_minus_chord": chord}
+
+    thr, tpr, fpr = roc["S_final"]
+    i_end = int(np.flatnonzero(fpr == 0)[-1])
+    i_corner = int(np.flatnonzero(thr >= corner)[-1])
+    top = max(pos.s_w.max(), neg.s_w.max())
+    i_low = int(np.flatnonzero(thr >= score["S_final"][1][neg.s_w == top].min())[-1])
+    thr_f, tpr_f, fpr_f = roc["S_f"]
+    i_tail = int(np.abs(thr_f[1:-1] - tail).argmin()) + 1
+    above = tpr_f[i_tail:] - (tpr_f[i_tail] + (fpr_f[i_tail:] - fpr_f[i_tail]) * (1 - tpr_f[i_tail]) / (1 - fpr_f[i_tail]))
+    points = pd.DataFrame([
+        at("marker", "end of the vertical segment", "S_final", i_end),
+        at("marker", "first operating point", "S_w", 1),
+        at("marker", "first operating point", "S_f", 1),
+        at("reference", "operating point at the threshold %g" % corner, "S_final", i_corner),
+        at("reference", "lowest score of the non-genuine trials with S_w at its maximum", "S_final", i_low),
+        at("reference", "operating point nearest the threshold %g" % tail, "S_f", i_tail, 0.0),
+        at("reference", "largest height above the chord from the previous point to the top right corner", "S_f",
+           i_tail + int(above.argmax()), float(above.max()))])
+
+    classes = list(neg.cls.unique())
+    out = []
+    for group, name, lo, hi in (
+            ("S_w at its maximum", "S_w", top, top),
+            ("S_f at its maximum", "S_f", thr_f[1], thr_f[1]),
+            ("second segment of the fused curve down to the threshold %g" % corner, "S_final", thr[i_corner], score["S_final"][1].max()),
+            ("second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum", "S_final", thr[i_low],
+             score["S_final"][1].max()),
+            ("last segment of the S_f curve", "S_f", thr_f[-2], thr_f[i_tail + 1])):
+        for trials, d, s in (("genuine", pos, score[name][0]), ("non-genuine", neg, score[name][1])):
+            m = (s >= lo) & (s <= hi)
+            for cls, q in [("all", d[m])] + ([(c, d[m & (d.cls == c)]) for c in classes] if trials == "non-genuine" else []):
+                out.append({"group": group, "score": name, "lower": lo, "upper": hi, "trials": trials, "cls": cls, "n": len(q),
+                            "mean_s_w": q.s_w.mean(), "sd_s_w": q.s_w.std(), "mean_s_f": q.s_f.mean(), "sd_s_f": q.s_f.std()})
+    return points, pd.DataFrame(out)
+
+
 def fig_decision(cfg):
     pos = load("e2_robustness")
     neg = load("e3_decision")
@@ -450,16 +511,38 @@ def fig_decision(cfg):
                title="Panel (a):", title_fontsize=6.8, alignment="left")
     ax.set_title("(a) score plane", pad=3)
     ax = axes[1]
-    rows = []
+    rows, roc = [], []
     for k, (lab, sp, sn) in enumerate(((r"$S_{\mathrm{final}}$ ($\alpha$ = %.1f)" % a, a * pos.s_w + (1 - a) * pos.s_f, a * neg.s_w + (1 - a) * neg.s_f),
                                        (r"$S_w$ only", pos.s_w, neg.s_w), (r"$S_f$ only", pos.s_f, neg.s_f))):
         thr, tpr, fpr, auc = metrics.roc_curve(sp.values, sn.values)
         ax.plot(fpr, tpr, color=SERIES[k], label="%s, AUC %.3f" % (lab, auc))
         rows.append(pd.DataFrame({"score": lab, "fpr": fpr, "tpr": tpr}))
+        roc.append((thr, tpr, fpr))
     ax.set_xlabel("false acceptance rate"), ax.set_ylabel("genuine acceptance rate")
     ax.set_xlim(-0.02, 1.0), ax.set_ylim(0, 1.02)
     ax.legend(loc="lower right", fontsize=6.5)
     ax.set_title("(b) ROC, all non-genuine classes", pad=3)
+    # inset of panel (b): the small false acceptance rates, where the three curves turn.  Every curve is drawn again with
+    # all its operating points.  The markers are the end of the vertical segment of the fused curve and the first operating
+    # point of each single path (rows "marker" of data/fig_decision_markers.csv)
+    points, groups = _decision_points(pos, neg, a, dict(zip(("S_final", "S_w", "S_f"), roc)))
+    zoom, box = (-0.004, 0.125), (0.42, 0.36, 0.54, 0.42)          # enlarged false acceptance rates;  place of the inset in the panel
+    axins = ax.inset_axes(box)
+    for k, (thr, tpr, fpr) in enumerate(roc):
+        axins.plot(fpr, tpr, color=SERIES[k])
+    for k, m in enumerate(points[points.kind == "marker"].itertuples()):
+        axins.plot([m.fpr], [m.tpr], linestyle="none", marker="o", markersize=4, markerfacecolor="white", markeredgecolor=SERIES[k],
+                   markeredgewidth=0.9, zorder=4, clip_on=False)
+    axins.set_xlim(*zoom), axins.set_ylim(0, 1.02)
+    axins.set_xticks([0, 0.05, 0.10], labels=["0", "0.05", "0.10"]), axins.set_yticks([0, 0.5, 1.0], labels=["0", "0.5", "1.0"])
+    axins.tick_params(labelsize=6.5, length=2, width=0.5, pad=1.5)
+    for side in axins.spines.values():
+        side.set_visible(True), side.set_linewidth(0.5), side.set_edgecolor(INK2)
+    # the enlarged range is shaded in the panel and joined to the inset by one line.  A frame around the range and a second
+    # line (Axes.indicate_inset_zoom) would run through the legend
+    ax.axvspan(*zoom, facecolor="#ebeae4", linewidth=0, zorder=0)
+    corner = ax.transData.inverted().transform(ax.transAxes.transform((box[0], box[1] + box[3])))
+    ax.plot([zoom[1], corner[0]], [1.02, corner[1]], color=INK2, linewidth=0.5, zorder=1.5)
     ax = axes[2]
     piv = grid.pivot(index="tau", columns="alpha", values="tpr_all")
     fa = grid.pivot(index="tau", columns="alpha", values="fpr_all")
@@ -478,11 +561,13 @@ def fig_decision(cfg):
     ax.set_title("(c) operating region", pad=3)
     fig.subplots_adjust(wspace=0.42)
     save(fig, "fig_decision", pd.concat(rows).iloc[::5].round(5), "score plane, ROC curves and (alpha, tau) operating region")
+    points.to_csv(os.path.join(FIG, "data", "fig_decision_markers.csv"), index=False, float_format="%.6f")
+    groups.to_csv(os.path.join(FIG, "data", "fig_decision_groups.csv"), index=False, float_format="%.6f")
 
 
 VARIANT_LABEL = {
     "full": "Complete framework", "vote_hard": "Unweighted voting", "single_anchor": "Single anchor ($K = 1$)",
-    "pixel_majority": "Pixel-wise majority fusion", "pixel_majority_median": "Pixel-wise majority + median bits (original submission)",
+    "pixel_majority": "Pixel-wise majority fusion", "pixel_majority_median": "Pixel-wise majority + median bits",
     "median_bits": "Median binarization", "grid_anchors": "Grid anchors (no SIFT selection)", "no_clearance": "No anchor clearance",
     "cartesian": "Cartesian patch (no log-polar)",
     "no_consensus": "No consensus validation", "no_relocation": "No relocation", "cartesian_no_reloc": "Cartesian patch, no relocation",
@@ -519,7 +604,7 @@ def fig_ablation(cfg):
     ax_a, ax_b = fig.add_subplot(left[0]), fig.add_subplot(left[1])
     right = outer[1].subgridspec(2, 1, height_ratios=[len(p2) + 1.2, max(1.0, len(p1) - len(p2))], hspace=0.0)
     ax_c = fig.add_subplot(right[0])
-    _barh(ax_a, [VARIANT_LABEL[v].replace(" (original", "\n(original") for v in p1], t.loc[p1, "ber_zero"].values, r"(a) BER$_{\mathrm{Zero}}$")
+    _barh(ax_a, [VARIANT_LABEL[v] for v in p1], t.loc[p1, "ber_zero"].values, r"(a) BER$_{\mathrm{Zero}}$")
     ax_a.set_xlabel("mean over %d attack settings" % n_att, fontsize=7)
     _barh(ax_b, [""] * len(p1), t.loc[p1, "margin_nc"].values, "(b) separation margin", fmt="%+.3f")
     ax_b.set_xlabel("genuine NC (1st percentile)\nminus largest impostor NC", fontsize=7)
@@ -1230,11 +1315,9 @@ def tab_ablation(cfg):
     cap = ("Module-level ablation on the full attack suite (69 settings, %d images). " % n_img + OWN_AUTH +
            " Reloc. fail.: trials with a relocation error above %g px." % E2.RELOC_FAIL_PX +
            " Margin: first percentile of the genuine NC minus the largest impostor NC. " + impostor_note("e4_ablation", ["variant"], "variant"))
-    first = " (original submission)"
     table(t, "tab_ablation", cap, digits={"PSNR (dB)": 2, "NC": 4, r"BER$_{\mathrm{Zero}}$": 4, r"BER$_{\mathrm{RONI}}$": 4,
                                           "Own. (\\%)": 1, "Auth. (\\%)": 1, "Reloc. fail. (\\%)": 2, "Impostor NC max": 3, "Margin": 3},
-          head=headings(t.columns, keep=("Variant",)), tabcolsep=4,
-          cells={"Variant": lambda v: stack(v[:-len(first)], first.strip(), align="l") if v.endswith(first) else _tex(v)})
+          head=headings(t.columns, keep=("Variant",)), tabcolsep=4)
 
 
 def tab_sensitivity(cfg):

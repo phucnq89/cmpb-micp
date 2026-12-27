@@ -1,0 +1,51 @@
+group,score,lower,upper,trials,cls,n,mean_s_w,sd_s_w,mean_s_f,sd_s_f
+S_w at its maximum,S_w,1.000000,1.000000,genuine,all,18246,1.000000,0.000000,0.948406,0.127291
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,all,3300,1.000000,0.000000,0.499576,0.031508
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,impostor,0,,,,
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,wrong_key,0,,,,
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,wrong_kw,0,,,,
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,false_claim,900,1.000000,0.000000,0.499947,0.031124
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,roi_substitution,0,,,,
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,roni_replacement,1800,1.000000,0.000000,0.498440,0.031774
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,roni_wipe,300,1.000000,0.000000,0.502090,0.030759
+S_w at its maximum,S_w,1.000000,1.000000,non-genuine,unprotected,300,1.000000,0.000000,0.502765,0.031554
+S_f at its maximum,S_f,1.000000,1.000000,genuine,all,5880,1.000000,0.000000,1.000000,0.000000
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,all,1500,0.374770,0.033419,1.000000,0.000000
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,impostor,0,,,,
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,wrong_key,0,,,,
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,wrong_kw,1500,0.374770,0.033419,1.000000,0.000000
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,false_claim,0,,,,
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,roi_substitution,0,,,,
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,roni_replacement,0,,,,
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,roni_wipe,0,,,,
+S_f at its maximum,S_f,1.000000,1.000000,non-genuine,unprotected,0,,,,
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,genuine,all,2986,0.987917,0.021535,0.511156,0.039780
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,all,3388,0.997118,0.019728,0.501446,0.036188
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,impostor,63,0.910858,0.027633,0.528849,0.027076
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,wrong_key,0,,,,
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,wrong_kw,0,,,,
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,false_claim,900,1.000000,0.000000,0.499947,0.031124
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,roi_substitution,25,0.834032,0.067612,0.679206,0.105313
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,roni_replacement,1800,1.000000,0.000000,0.498440,0.031774
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,roni_wipe,300,1.000000,0.000000,0.502090,0.030759
+second segment of the fused curve down to the threshold 0.74,S_final,0.740048,0.853197,non-genuine,unprotected,300,1.000000,0.000000,0.502765,0.031554
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,genuine,all,2854,0.990673,0.016563,0.512300,0.039392
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,all,3335,0.998994,0.011472,0.500611,0.034653
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,impostor,22,0.937107,0.017653,0.531025,0.027537
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,wrong_key,0,,,,
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,wrong_kw,0,,,,
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,false_claim,900,1.000000,0.000000,0.499947,0.031124
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,roi_substitution,13,0.848309,0.064201,0.711844,0.095094
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,roni_replacement,1800,1.000000,0.000000,0.498440,0.031774
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,roni_wipe,300,1.000000,0.000000,0.502090,0.030759
+second segment of the fused curve down to the lowest non-genuine trial with S_w at its maximum,S_final,0.760317,0.853197,non-genuine,unprotected,300,1.000000,0.000000,0.502765,0.031554
+last segment of the S_f curve,S_f,0.321429,0.549107,genuine,all,2793,0.976035,0.049349,0.499495,0.028719
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,all,34101,0.457051,0.202046,0.495511,0.029204
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,impostor,28144,0.404860,0.113547,0.495836,0.028714
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,wrong_key,1428,0.375199,0.033867,0.495447,0.027575
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,wrong_kw,0,,,,
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,false_claim,852,1.000000,0.000000,0.496372,0.027877
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,roi_substitution,1409,0.380217,0.097047,0.488183,0.039745
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,roni_replacement,1710,1.000000,0.000000,0.495093,0.028831
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,roni_wipe,280,1.000000,0.000000,0.497633,0.026582
+last segment of the S_f curve,S_f,0.321429,0.549107,non-genuine,unprotected,278,1.000000,0.000000,0.497945,0.027409

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the article given under preferred-citation and this release."
 title: "cmpb-micp: hybrid ROI zero-watermarking and RONI embedding for medical image protection"
 type: software
-version: 1.0.0
-date-released: 2026-12-01
+version: 1.0.1
+date-released: 2026-12-27
 license: MIT
 abstract: "Reference implementation and complete experimental protocol of a hybrid framework for medical image protection. A zero-watermark is derived from robust features of the region of interest (ROI), which is left unchanged, and a keyed digest of these features is embedded in the region of non-interest (RONI). The repository contains the library, the scripts of all experiments (fidelity, robustness under 69 attack settings, decision analysis, ablation, parameter sensitivity, security, ROI integrity, baselines, scale and run time), the provenance manifest of the 300 public images used, and the result tables of the article as CSV files. The images themselves are third-party material and are not redistributed."
 keywords:
